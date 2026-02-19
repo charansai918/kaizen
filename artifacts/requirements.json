@@ -1,0 +1,20 @@
+{
+  "userStories": [
+    "As a customer, I want to browse products so that I can find items to purchase.",
+    "As a customer, I want to add products to a shopping cart so that I can manage my selections before checkout.",
+    "As a customer, I want to proceed to checkout so that I can complete my purchase.",
+    "As a customer, I want to make payments securely so that I can buy products with confidence.",
+    "As a customer, I want to receive order confirmations so that I know my purchase was successful.",
+    "As an administrator, I want to manage products (add, edit, delete) so that I can keep the catalog up-to-date.",
+    "As an administrator, I want to view and manage orders so that I can process and fulfill them."
+  ],
+  "scope": "The project involves building a foundational e-commerce platform named 'orymart' that supports product browsing, shopping cart functionality, secure checkout and payment processing, and basic order management for both customers and administrators.",
+  "assumptions": [
+    "A payment gateway will be integrated for processing transactions.",
+    "Product data (e.g., images, descriptions, prices, inventory) will be provided and maintained.",
+    "Shipping methods and associated costs will be defined.",
+    "Tax calculation rules will be provided.",
+    "The platform will initially focus on a business-to-consumer (B2C) model.",
+    "User authentication and authorization will be implemented for both customers and administrators."
+  ]
+}
